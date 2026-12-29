@@ -1,0 +1,21 @@
+{
+  "name": "presentations",
+  "private": true,
+  "description": "Presentations written in markdown and published with GitHub Pages",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "marp --no-stdin --config marp.config.mjs --server .",
+    "new": "node scripts/new.mjs",
+    "lint": "markdownlint-cli2",
+    "pdf": "marp --config marp.config.mjs --no-stdin --pdf --pdf-notes",
+    "pptx": "marp --config marp.config.mjs --no-stdin --pptx"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "4.5.1",
+    "js-yaml": "5.6.2",
+    "markdownlint-cli2": "0.25.0"
+  }
+}

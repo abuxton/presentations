@@ -151,3 +151,8 @@ sketch
 pdf/*
 .rake_t_cache
 static
+
+# Exports from npm run pdf and npm run pptx
+decks/*/slides.pdf
+decks/*/slides.pptx
+decks/*/slides.html

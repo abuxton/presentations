@@ -1,0 +1,54 @@
+/* @theme abuxton */
+/* @auto-scaling true */
+@import "default";
+
+:root {
+  --ink: #1d1d1b;
+  --muted: #6b6b66;
+  --paper: #ffffff;
+  --rule: #e4e0d6;
+  --accent: #b3261e;
+  --code-bg: #f4f1ea;
+}
+
+section {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 28px;
+  line-height: 1.45;
+  padding: 60px 70px 80px;
+}
+
+h1, h2, h3, h4 { color: var(--ink); border: 0; line-height: 1.2; font-weight: 700; }
+h1 { font-size: 1.8em; margin: 0 0 0.35em; padding: 0; }
+h2 { font-size: 1.2em; margin: 0 0 0.8em; color: var(--accent); font-weight: 600; }
+h3 { font-size: 1.05em; margin: 0 0 0.6em; color: var(--muted); font-weight: 600; }
+h4 { font-size: 1em; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+li + li { margin-top: 0.3em; }
+
+blockquote {
+  border-left: 4px solid var(--accent);
+  color: var(--muted);
+  font-size: 0.8em;
+  margin: 1.4em 0 0;
+  padding: 0 0 0 1em;
+}
+
+code { background: var(--code-bg); }
+pre { background: var(--code-bg); border: 0; border-left: 4px solid var(--accent); border-radius: 0; font-size: 0.72em; }
+video { display: block; max-width: 100%; max-height: 430px; margin: 0 auto; }
+
+footer, section::after { color: var(--muted); font-size: 16px; }
+
+/* Title, section and closing slides: <!-- _class: lead --> */
+section.lead h1 { font-size: 2.4em; }
+
+/* Slides with a lot of text: <!-- _class: dense --> */
+section.dense { font-size: 23px; }
+
+/* Text beside code: <!-- _class: columns -->, then code goes on the right */
+section.columns { display: grid; grid-template-columns: 1fr 1.7fr; column-gap: 40px; align-content: center; }
+section.columns > :not(footer) { grid-column: 1; }
+section.columns > marp-pre, section.columns > pre { grid-column: 2; grid-row: 1 / span 4; align-self: center; margin: 0; }
