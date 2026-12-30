@@ -6,13 +6,17 @@ adam's talks. Each folder in `decks/` is one talk, written in `slides.md` and bu
 
 1. **Merging publishes.** GitHub Pages serves `main` from the repository root, at <https://blog.abcdevelopment.co.uk/presentations/>. Every committed file is public.
 2. **Edit the source, commit the build.** `slides.md` is the source. `npm run build` writes each deck's `index.html`, the root `index.html` and the table in `README.md`. Commit them together, or the `check` workflow fails.
-3. **Keep every deck.** adam wants old talks kept. The originals from before the move to Marp are on the `archive` branch.
+3. **Keep every deck** unless adam asks for one to go. adam wants old talks kept. The originals from before the move to Marp are on the `archive` branch.
 4. **Old decks are a record.** Fix spelling and broken slides. Ask adam before changing what a talk says, and leave dated facts as they were.
 5. **Working files go in `./tmp/`**, which git ignores.
 
 ## Working on a deck
 
 Follow [`.claude/skills/deck/SKILL.md`](.claude/skills/deck/SKILL.md) to add, edit or fix a talk. In Claude Code that is `/deck`.
+
+### Shared slides
+
+Every deck has the same introduction as its second slide, and the same thank you picture straight after Q&A. Both are in [`templates/slides.md`](templates/slides.md). To change one, change it there and in every deck. Anything about adam that belongs to one talk goes in that slide's speaker notes.
 
 ## Voice
 

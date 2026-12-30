@@ -17,6 +17,18 @@ footer: "@digitaladept · abuxton.github.io"
 
 ---
 
+<!-- _class: dense -->
+
+# Introductions first!
+
+A need to support my coffee addiction has taken me around the world, working with and supporting all manner of development teams. The same addiction has got me through long days and nights of platform integrations, firefighting and launch management in startups, gaming, finance and most fields of enterprise.
+
+Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
+
+![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
+
+---
+
 ## A discussion of using seemingly competitive technology in a complementary way!
 
 <video src="_avi/muppetspairprogramming.mp4" controls></video>
@@ -145,7 +157,13 @@ Puppet don't make a package manager, a service manager or a version control syst
 
 # Q&A?
 
-## Thank you
+---
+
+<!-- _class: lead -->
+
+![w:640](../../assets/_shared/_images/thankyou_cloud.jpeg)
+
+[Photo: wwworks on Flickr](https://www.flickr.com/photos/wwworks/4759535950)
 
 ---
 

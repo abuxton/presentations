@@ -12,7 +12,6 @@ Each folder in [`decks`](decks) is one presentation: a `slides.md` you can read 
 | DevOps Distilled | [markdown](decks/devops_distilled/slides.md) |
 | Roles-First Implementation | [markdown](decks/roleplay/slides.md) |
 | Terraform with Compliments | [markdown](decks/terraform-with-compliments/slides.md) |
-| Terraform with Configuration Management (draft) | [markdown](decks/terraform-cfgmgmt/slides.md) |
 | Three Days of Change | [markdown](decks/3daysofchange/slides.md) |
 
 <!-- /decks -->
