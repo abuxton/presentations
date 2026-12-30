@@ -1,0 +1,17 @@
+name: Fix a slide
+description: A typo, a dead link, a missing picture or something that's wrong
+labels: ["bug"]
+body:
+  - type: input
+    id: slide
+    attributes:
+      label: Which slide?
+      description: Paste the address from your browser, or give the deck and the slide's heading.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what should it be?
+    validations:
+      required: true

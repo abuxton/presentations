@@ -2,6 +2,8 @@
 
 Each folder in [`decks`](decks) is one presentation: a `slides.md` you can read here, present as slides, or open as a web page. The published index is [`index.html`](index.html).
 
+<!-- decks: npm run build writes this table -->
+
 | Deck | Slides |
 | --- | --- |
 | Automating, Configuring and Managing Security | [markdown](decks/puppetizing_security/slides.md) |
@@ -12,6 +14,8 @@ Each folder in [`decks`](decks) is one presentation: a `slides.md` you can read 
 | Terraform with Compliments | [markdown](decks/terraform-with-compliments/slides.md) |
 | Terraform with Configuration Management (draft) | [markdown](decks/terraform-cfgmgmt/slides.md) |
 | Three Days of Change | [markdown](decks/3daysofchange/slides.md) |
+
+<!-- /decks -->
 
 ## Presenting
 
@@ -25,8 +29,9 @@ The slides use [Marp](https://marp.app): `---` starts a new slide, and an HTML c
 npm install
 npm run new -- my-talk "My Talk"        # start a deck from templates/slides.md
 npm start                               # preview at http://localhost:8080, reloads as you type
-npm run build                           # rebuild every deck and the index page
+npm run build                           # rebuild every deck, the index page and the table above
 npm run lint                            # check the markdown
+npm run shots -- my-talk                # a picture of each slide, in tmp/shots (needs Chrome or Edge)
 npm run pdf -- decks/my-talk/slides.md  # export a PDF (needs Chrome, Edge or Firefox)
 npm run pptx -- decks/my-talk/slides.md # export a PowerPoint
 ```
@@ -42,3 +47,11 @@ Things worth knowing:
 ## Publishing
 
 GitHub Pages serves the `main` branch as it is, so run `npm run build` and commit the HTML along with the markdown. The `check` workflow fails if you forget.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents start at [AGENTS.md](AGENTS.md).
+
+## Licence
+
+The words, theme and scripts are released into the public domain under the [Unlicense](LICENSE). That doesn't cover other people's work shown in the decks, such as xkcd comics, photographs, logos and vendor diagrams. Those belong to their owners, on their own terms.

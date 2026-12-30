@@ -1,6 +1,7 @@
 {
   "name": "presentations",
   "private": true,
+  "license": "Unlicense",
   "description": "Presentations written in markdown and published with GitHub Pages",
   "engines": {
     "node": ">=22"
@@ -10,6 +11,7 @@
     "start": "marp --no-stdin --config marp.config.mjs --server .",
     "new": "node scripts/new.mjs",
     "lint": "markdownlint-cli2",
+    "shots": "node scripts/shots.mjs",
     "pdf": "marp --config marp.config.mjs --no-stdin --pdf --pdf-notes",
     "pptx": "marp --config marp.config.mjs --no-stdin --pptx"
   },

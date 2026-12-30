@@ -1,0 +1,26 @@
+name: New deck
+description: A brief for a new talk, with enough in it for an agent to start
+labels: ["enhancement"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Who is it for, and how long is it?
+      placeholder: A Terraform meetup, 20 minutes
+  - type: textarea
+    id: points
+    attributes:
+      label: Points to make
+      description: Rough notes are fine. Your own phrases are better than tidy ones.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links, stories and pictures to use

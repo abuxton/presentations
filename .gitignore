@@ -156,3 +156,6 @@ static
 decks/*/slides.pdf
 decks/*/slides.pptx
 decks/*/slides.html
+
+# Working files, including npm run shots
+/tmp/

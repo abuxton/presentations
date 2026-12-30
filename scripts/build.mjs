@@ -1,4 +1,5 @@
-// Builds decks/<name>/slides.md into decks/<name>/index.html, plus the root index.html.
+// Builds decks/<name>/slides.md into decks/<name>/index.html, plus the root index.html
+// and the table of decks in README.md.
 // The output is committed, because GitHub Pages serves this repository as it is.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -72,4 +73,10 @@ ${cards.join('\n')}
 </html>
 `,
 );
-console.log(`Built ${decks.length} decks and index.html`);
+const rows = decks.map((d) => `| ${d.title.replaceAll('|', '\\|')}${d.draft ? ' (draft)' : ''} | [markdown](${d.source}) |`);
+const table = /(<!-- decks:.*? -->\n)[\s\S]*?(\n<!-- \/decks -->)/;
+const readme = readFileSync('README.md', 'utf8');
+if (!table.test(readme)) throw new Error('README.md: the decks comments around the table are missing');
+writeFileSync('README.md', readme.replace(table, (_, open, close) => `${open}\n| Deck | Slides |\n| --- | --- |\n${rows.join('\n')}\n${close}`));
+
+console.log(`Built ${decks.length} decks, index.html and the README table`);
