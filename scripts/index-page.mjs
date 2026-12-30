@@ -3,15 +3,18 @@ const BLOG = 'https://blog.abcdevelopment.co.uk/';
 const REPO = 'https://github.com/abuxton/presentations/blob/main';
 const PHOTO = 'assets/_shared/_images/avatar.jpg';
 
-// The blog's own menu, with this page added. If the blog's menu changes, change it here too.
+// The blog's own menu. If it changes, change it here too, and in common/teach/assets/blog_theme.py in
+// abuxton/dojo. The names in NEW_TAB open in a new tab, so nobody loses this page.
 const MENU = [
-  ['Home', BLOG, 'M3 11l9-8 9 8M5 9.5V20h14V9.5'],
+  ['Home (blog)', BLOG, 'M3 11l9-8 9 8M5 9.5V20h14V9.5'],
   ['Tags', `${BLOG}tags/`, 'M3 4h8l10 10-7 7L3 11zM7.5 8.5h.01'],
   ['Categories', `${BLOG}categories/`, 'M4 6h12M4 12h16M4 18h9'],
   ['Archives', `${BLOG}archives/`, 'M3 4h18v5H3zM5 9v11h14V9M10 13h4'],
   ['Presentations', './', 'M3 4h18M5 4v11h14V4M12 15v3M8 21l4-3 4 3'],
+  ['Dojo', `${BLOG}dojo/`, 'M3 5c6 2 12 2 18 0M4 10h16M7 6.5V21M17 6.5V21'],
   ['About', `${BLOG}about/`, 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 11v5M12 8h.01'],
 ];
+const NEW_TAB = ['Home (blog)', 'Dojo'];
 
 // What a deck's status can be, and the words on its banner.
 export const STATUS = { draft: 'Draft', live: 'Live', archived: 'Archived' };
@@ -20,7 +23,7 @@ const escape = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const menuItem = ([name, url, icon]) =>
-  `<a href="${url}"${url === './' ? ' aria-current="page"' : ''}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="${icon}"/></svg>${name}</a>`;
+  `<a href="${url}"${url === './' ? ' aria-current="page"' : ''}${NEW_TAB.includes(name) ? ` target="_blank" rel="noopener" aria-label="${name}, opens in a new tab"` : ''}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="${icon}"/></svg>${name}</a>`;
 
 const talk = (deck, cover) => `<article class="talk">
   <a class="cover" href="${deck.url}" tabindex="-1" aria-hidden="true"><picture><source media="(prefers-color-scheme: dark)" srcset="${cover.dark}"><img src="${cover.light}" alt="" width="960" height="540" loading="lazy"></picture></a>
