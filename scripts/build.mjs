@@ -12,6 +12,8 @@ import { indexPage } from './index-page.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(root);
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
 const decks = readdirSync('decks')
   .filter((name) => existsSync(`decks/${name}/slides.md`))
   .map((name) => {
@@ -19,6 +21,10 @@ const decks = readdirSync('decks')
     const markdown = readFileSync(source, 'utf8');
     const meta = load(markdown.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? '') ?? {};
     if (!meta.title || !meta.description) throw new Error(`${source}: front matter needs a title and a description`);
+    // The date sits in Marp's header setting, which is how the theme gets it onto the slides.
+    const [, month, year] = /^(\w+) (\d{4})$/.exec(meta.header) ?? [];
+    if (!MONTHS.includes(month)) throw new Error(`${source}: front matter needs the talk's date, like header: "April 2014"`);
+    const date = { text: meta.header, iso: `${year}-${String(MONTHS.indexOf(month) + 1).padStart(2, '0')}` };
 
     // A missing picture is otherwise only noticed on the day.
     // Code is skipped, because the template shows how to write a picture.
@@ -27,7 +33,7 @@ const decks = readdirSync('decks')
     for (const path of paths) {
       if (!/^https?:/.test(path) && !existsSync(join('decks', name, path))) throw new Error(`${source}: ${path} does not exist`);
     }
-    return { name, source, ...meta };
+    return { ...meta, name, source, date };
   })
   .sort((a, b) => a.title.localeCompare(b.title, 'en'));
 

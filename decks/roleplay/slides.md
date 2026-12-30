@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Roles-First Implementation"
 description: "Role and profile-led Puppet development, a little like Minecraft."
+header: "November 2015"
 footer: "@digitaladept · abuxton.github.io"
 ---
 

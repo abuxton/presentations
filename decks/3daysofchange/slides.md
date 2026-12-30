@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Three Days of Change"
 description: "Day 0, day 1 and day 2 of adopting DevOps: tooling, responsibilities and communication."
+header: "November 2022"
 footer: "abuxton.github.io"
 ---
 

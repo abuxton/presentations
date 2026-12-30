@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Complementary, not Competitive"
 description: "Using seemingly competitive DevOps tools together, and agreeing where the boundaries sit."
+header: "March 2016"
 footer: "@digitaladept · abuxton.github.io"
 ---
 

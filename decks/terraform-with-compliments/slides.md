@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Terraform with Compliments"
 description: "Using Terraform alongside Packer, configuration management and day 2 tooling, rather than in competition with them."
+header: "November 2022"
 footer: "abuxton.github.io"
 ---
 

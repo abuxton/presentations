@@ -24,7 +24,7 @@ const talk = (deck, cover) => `<article class="talk">
   <div class="about">
     <h2><a href="${deck.url}">${escape(deck.title)}</a></h2>
     <p>${escape(deck.description)}</p>
-    <div class="meta"><span>${deck.slides} slides</span><a href="${REPO}/${deck.source}" aria-label="Markdown for ${escape(deck.title)}">Markdown</a>${deck.draft ? '<span class="draft">Draft</span>' : ''}</div>
+    <div class="meta"><time datetime="${deck.date.iso}">${deck.date.text}</time><span>${deck.slides} slides</span><a href="${REPO}/${deck.source}" aria-label="Markdown for ${escape(deck.title)}">Markdown</a>${deck.draft ? '<span class="draft">Draft</span>' : ''}</div>
   </div>
 </article>`;
 

@@ -13,5 +13,6 @@ if (existsSync(dir)) {
 }
 mkdirSync(`${dir}/_images`, { recursive: true });
 const template = readFileSync('templates/slides.md', 'utf8');
-writeFileSync(`${dir}/slides.md`, template.replaceAll('TITLE', () => title.replaceAll('"', "'")));
+const date = new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+writeFileSync(`${dir}/slides.md`, template.replace('MONTH YEAR', date).replaceAll('TITLE', () => title.replaceAll('"', "'")));
 console.log(`Created ${dir}/slides.md`);
