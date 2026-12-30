@@ -1,5 +1,6 @@
 {
     "recommendations": [
+        "marp-team.marp-vscode",
         "DavidAnson.vscode-markdownlint",
         "donjayamanne.githistory",
         "Gruntfuggly.todo-tree",

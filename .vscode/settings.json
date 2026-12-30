@@ -1,2 +1,6 @@
 {
+  "markdown.marp.themes": [
+    "./themes/abuxton.css"
+  ],
+  "markdown.marp.html": "all"
 }

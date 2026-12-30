@@ -1,0 +1,15 @@
+{
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules"],
+  "config": {
+    "MD013": false, // line length
+    "MD001": false, // heading levels are chosen for their size on the slide
+    "MD024": false, // slides may repeat a heading
+    "MD025": false, // every slide has its own top-level heading
+    "MD026": false, // headings may end in punctuation
+    "MD033": false, // inline HTML, for video
+    "MD036": false, // emphasis used as a heading
+    "MD041": false, // decks start with front matter
+    "MD045": false // background pictures have no alt text
+  }
+}

@@ -1,0 +1,199 @@
+---
+marp: true
+theme: abuxton
+paginate: true
+title: "Terraform with Compliments"
+description: "Using Terraform alongside Packer, configuration management and day 2 tooling, rather than in competition with them."
+footer: "abuxton.github.io"
+---
+
+<!-- _class: lead -->
+
+# Complimentary Terraform
+
+Using Terraform with Other tools such as Packer, Configuration Management (Ansible, Puppet etc) and scripts used in day 2 operations. A discussion.
+
+![bg right:45% fit](https://imgs.xkcd.com/comics/automation.png)
+
+<!--
+- Deck presentation of Terraform, boundaries and lifecycle management complimentary to other tools such as Packer & config management tools.
+-->
+
+---
+
+# Introductions First!
+
+From a background in scratching around in the guts of disparate and deprecated systems both technological and physical. A former lots of things, project manager, system administrator, university technician, Product Owner, consultant and chef! (The food type).
+
+![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
+
+<https://abuxton.github.io>
+
+> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+
+---
+
+![bg fit](_images/anders.com-devops_tooling.png)
+
+<!--
+- Yeah thats terrifying!
+- what goes where?
+- who does what?
+- Who is responsible for X?
+- Who made that decision?
+-->
+
+---
+
+# Terraform
+
+Lets start with Terraform
+
+- Infrastructure as Code (IaC)
+- Declarative modelling language (HCL)
+- Deployment, provisioning and platform abstraction
+
+![bg right:45% fit](../../assets/_shared/_images/512px-Terraform_Logo.svg.png)
+
+> Widely used, community driven, but it's rarely solely used.
+
+---
+
+# Provisioning
+
+Packer and Provisioners
+
+- [Provisioners](https://developer.hashicorp.com/packer/docs/provisioners)
+  - Scripting languages
+  - Ansible, Puppet, Salt etc [plugins](https://developer.hashicorp.com/packer/plugins)
+
+![bg right:45% fit](_images/packer-intro-illustration.svg)
+
+> Lets start with a classic example, terraform can't build images easily so we extend it's capabilities with Packer.
+
+<!--
+- Boundaries
+    - Packaging images
+    - configuring those images using provisioners
+    - may be the same configuration management tool we'll discuss later
+-->
+
+---
+
+# Platform specific automation
+
+- Amazon Cloud Formation
+- Azure ARM templates
+- GCP Deployment Manager
+- VMWare Aria
+- Others you can mention!
+
+![bg right:45% fit](https://imgs.xkcd.com/comics/the_cloud.png)
+
+> At the other end we have platform specific automation
+
+---
+
+# Day 2 operations
+
+- Ansible, Chef, Puppet, Salt ...
+- Autoscaling configuration
+- UI driven change process
+- People driven change
+
+![bg right:45% fit](_images/trondrift.jpeg)
+
+Who can resist an excuse to use a Tron bike to illustrate DRIFT!
+
+> In the middle we have those things that cause change whether prescriptive or adhoc.
+
+---
+
+<!-- _class: columns -->
+
+# Responsibilities
+
+- Build or source?
+- Deploy or configure?
+- Redeploy or reconfigure?
+- Change management?
+- Drift detection or monitoring?
+
+```hcl
+resource "aws_instance" "my-instance" {
+...
+user_data = << EOF
+  #! /bin/bash
+  sudo apt-get update
+  sudo apt-get install -y apache2
+  sudo systemctl start apache2
+  sudo systemctl enable apache2
+  echo "<h1>Deployed via Terraform</h1>" | sudo tee /var/www/html/index.html
+EOF
+tags = {
+  Owner = "Terraform"
+}
+}
+```
+
+---
+
+<!-- _class: columns dense -->
+
+# Terraform concepts
+
+- Lifecycle managment
+- State management
+  - `state rm`
+  - `terraform --target`
+- Sentinel `on_change` policies
+
+```hcl
+resource "aws_instance" "example" {
+  # ...
+
+  lifecycle {
+    ignore_changes = [
+      # Ignore changes to tags, e.g. because a management agent
+      # updates these based on some ruleset managed elsewhere.
+      tags,
+    ]
+  }
+}
+```
+
+> Which ever tool as responsibility, you need to know how to remove that responsibility from the others NOT just Terraform
+
+<!--
+- Puppet, Ansible, Chef (dry-run enforcement)
+- platform specific tools
+-->
+
+---
+
+<!-- _class: lead -->
+
+# Q & A
+
+Feel free to ask, I may even have an answer!
+
+> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+
+---
+
+<!-- _class: lead -->
+
+![w:640](../../assets/_shared/_images/thankyou_cloud.jpeg)
+
+[Photo: wwworks on Flickr](https://www.flickr.com/photos/wwworks/4759535950)
+
+---
+
+# References
+
+- <https://xkcd.com> always for providing humour and visual entertainment.
+- <https://developer.hashicorp.com/terraform>
+- <https://developer.hashicorp.com/packer>
+- <https://docs.hashicorp.com/sentinel>
+
+> If you want me to remove your intellectual property feel free to contact me!
