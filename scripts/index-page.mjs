@@ -13,6 +13,9 @@ const MENU = [
   ['About', `${BLOG}about/`, 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 11v5M12 8h.01'],
 ];
 
+// What a deck's status can be, and the words on its banner.
+export const STATUS = { draft: 'Draft', live: 'Live', archived: 'Archived' };
+
 const escape = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
@@ -24,8 +27,9 @@ const talk = (deck, cover) => `<article class="talk">
   <div class="about">
     <h2><a href="${deck.url}">${escape(deck.title)}</a></h2>
     <p>${escape(deck.description)}</p>
-    <div class="meta"><time datetime="${deck.date.iso}">${deck.date.text}</time><span>${deck.slides} slides</span><a href="${REPO}/${deck.source}" aria-label="Markdown for ${escape(deck.title)}">Markdown</a>${deck.draft ? '<span class="draft">Draft</span>' : ''}</div>
+    <div class="meta"><time datetime="${deck.date.iso}">${deck.date.text}</time><span>${deck.slides} slides</span><a href="${REPO}/${deck.source}" aria-label="Markdown for ${escape(deck.title)}">Markdown</a></div>
   </div>
+  <span class="status ${deck.status}">${STATUS[deck.status]}</span>
 </article>`;
 
 export const indexPage = (decks, covers) => `<!DOCTYPE html>
