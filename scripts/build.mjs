@@ -23,7 +23,9 @@ const decks = readdirSync('decks')
     if (!meta.title || !meta.description) throw new Error(`${source}: front matter needs a title and a description`);
 
     // A missing picture is otherwise only noticed on the day.
-    const paths = [...markdown.matchAll(/!\[[^\]]*\]\(([^)\s]+)|\bsrc="([^"]+)"/g)].map((m) => m[1] ?? m[2]);
+    // Code is skipped, because the template shows how to write a picture.
+    const prose = markdown.replace(/^```[\s\S]*?^```/gm, '').replace(/`[^`\n]*`/g, '');
+    const paths = [...prose.matchAll(/!\[[^\]]*\]\(([^)\s]+)|\bsrc="([^"]+)"/g)].map((m) => m[1] ?? m[2]);
     for (const path of paths) {
       if (!/^https?:/.test(path) && !existsSync(join('decks', name, path))) throw new Error(`${source}: ${path} does not exist`);
     }
