@@ -37,7 +37,8 @@ npm run pptx -- decks/my-talk/slides.md # export a PowerPoint
 
 Things worth knowing:
 
-- `title` and `description` at the top of `slides.md` appear on the index page. `draft: true` adds a draft label.
+- `title` and `description` at the top of `slides.md` appear on the index page, beside a picture of the title slide. `draft: true` adds a draft label.
+- The build takes those pictures again when a title slide or the theme changes, which needs Chrome. The index page's look is in [`assets/index.css`](assets/index.css), and its menu is a copy of the blog's in [`scripts/index-page.mjs`](scripts/index-page.mjs).
 - Write lists with `-`. Marp reveals lists written with `*` one item at a time.
 - `![bg right:45% fit](_images/picture.png)` puts a picture beside the text.
 - `<!-- _class: lead -->` is for title slides, `dense` for slides with a lot of text, and `columns` for text beside code.
