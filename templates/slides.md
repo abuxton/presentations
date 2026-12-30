@@ -2,7 +2,7 @@
 marp: true
 theme: abuxton
 paginate: true
-draft: true
+status: draft
 title: "TITLE"
 description: "One line that appears on the index page."
 header: "MONTH YEAR"

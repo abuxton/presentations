@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { load } from 'js-yaml';
 import { buildCovers } from './covers.mjs';
-import { indexPage } from './index-page.mjs';
+import { indexPage, STATUS } from './index-page.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(root);
@@ -21,6 +21,10 @@ const decks = readdirSync('decks')
     const markdown = readFileSync(source, 'utf8');
     const meta = load(markdown.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? '') ?? {};
     if (!meta.title || !meta.description) throw new Error(`${source}: front matter needs a title and a description`);
+    // A deck is live unless it says otherwise. The old draft setting would now go out as live, so stop on it.
+    const status = meta.status ?? 'live';
+    if (!Object.hasOwn(STATUS, status)) throw new Error(`${source}: status is "${status}", and has to be one of ${Object.keys(STATUS).join(', ')}`);
+    if ('draft' in meta) throw new Error(`${source}: use "status: draft" instead of "draft: ${meta.draft}"`);
     // The date sits in Marp's header setting, which is how the theme gets it onto the slides.
     const [, month, year] = /^(\w+) (\d{4})$/.exec(meta.header) ?? [];
     if (!MONTHS.includes(month)) throw new Error(`${source}: front matter needs the talk's date, like header: "April 2014"`);
@@ -33,7 +37,7 @@ const decks = readdirSync('decks')
     for (const path of paths) {
       if (!/^https?:/.test(path) && !existsSync(join('decks', name, path))) throw new Error(`${source}: ${path} does not exist`);
     }
-    return { ...meta, name, source, date };
+    return { ...meta, name, source, date, status };
   })
   .sort((a, b) => a.title.localeCompare(b.title, 'en'));
 
@@ -52,7 +56,7 @@ execFileSync('rm', ['-f', ...decks.map((d) => `decks/${d.name}/slides.html`)]);
 const covers = await buildCovers(talks);
 writeFileSync('index.html', indexPage(talks, covers));
 
-const rows = decks.map((d) => `| ${d.title.replaceAll('|', '\\|')}${d.draft ? ' (draft)' : ''} | [markdown](${d.source}) |`);
+const rows = decks.map((d) => `| ${d.title.replaceAll('|', '\\|')}${d.status === 'live' ? '' : ` (${d.status})`} | [markdown](${d.source}) |`);
 const table = /(<!-- decks:.*? -->\n)[\s\S]*?(\n<!-- \/decks -->)/;
 const readme = readFileSync('README.md', 'utf8');
 if (!table.test(readme)) throw new Error('README.md: the decks comments around the table are missing');

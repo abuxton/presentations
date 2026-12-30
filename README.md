@@ -37,7 +37,7 @@ npm run pptx -- decks/my-talk/slides.md # export a PowerPoint
 
 Things worth knowing:
 
-- `title` and `description` at the top of `slides.md` appear on the index page, beside a picture of the title slide. `draft: true` adds a draft label.
+- `title` and `description` at the top of `slides.md` appear on the index page, beside a picture of the title slide. `status` sets the banner across its corner: `draft`, `live` or `archived`. Leave it out and the talk is live.
 - `header` is the talk's month and year, such as `"April 2014"`. It shows at the bottom right of every slide and on the index page. `npm run new` fills in the current month.
 - The build takes those pictures again when a title slide or the theme changes, which needs Chrome. The index page's look is in [`assets/index.css`](assets/index.css), and its menu is a copy of the blog's in [`scripts/index-page.mjs`](scripts/index-page.mjs).
 - Write lists with `-`. Marp reveals lists written with `*` one item at a time.
