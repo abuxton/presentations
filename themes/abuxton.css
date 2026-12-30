@@ -82,6 +82,11 @@ footer, section::after { bottom: 0; color: var(--muted); font-size: 17px; font-w
 footer { left: 70px; top: auto; }
 section::after { right: 40px; }
 
+/* The talk's date goes beside the page number. It is Marp's header setting, read from the
+   slide because Marp's own header would stop short of a picture on the right. */
+header { display: none; }
+section[data-header]::after { content: attr(data-header) " · " attr(data-marpit-pagination); }
+
 /* Title, section and closing slides: <!-- _class: lead -->
    The blog's photo and name go above the title. */
 section.lead { background: var(--side); }

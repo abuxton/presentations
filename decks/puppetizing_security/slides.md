@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Automating, Configuring and Managing Security"
 description: "Standards, remediation, assurance and reporting, and how they tie into Puppet."
+header: "February 2020"
 footer: "@digitaladept · abuxton.github.io"
 ---
 

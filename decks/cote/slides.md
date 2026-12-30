@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "Chicken or the Eggs"
 description: "Getting started with configuration management: where do you start, and what comes first? First aimed at PUG London 2014."
+header: "April 2014"
 footer: "@digitaladept · abuxton.github.io"
 ---
 

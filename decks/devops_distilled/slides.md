@@ -4,6 +4,7 @@ theme: abuxton
 paginate: true
 title: "DevOps Distilled"
 description: "What DevOps is when distilled to its core: communication, responsibilities and capabilities."
+header: "January 2020"
 footer: "@digitaladept · abuxton.github.io"
 ---
 

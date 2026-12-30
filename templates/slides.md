@@ -5,6 +5,7 @@ paginate: true
 draft: true
 title: "TITLE"
 description: "One line that appears on the index page."
+header: "MONTH YEAR"
 footer: "abuxton.github.io"
 ---
 
