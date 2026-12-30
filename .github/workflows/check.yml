@@ -6,13 +6,21 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+# A newer push to a pull request replaces the run before it.
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
 jobs:
+  # Branch protection on main requires this job by name.
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -26,6 +34,7 @@ jobs:
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git status --short
+            git diff --stat
             echo "::error::Run npm run build and commit the result"
             exit 1
           fi
