@@ -21,15 +21,19 @@ Using Terraform with other tools such as Packer, configuration management (Ansib
 
 ---
 
+<!-- _class: dense -->
+
 # Introductions first!
 
-I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
+A need to support my coffee addiction has taken me around the world, working with and supporting all manner of development teams. The same addiction has got me through long days and nights of platform integrations, firefighting and launch management in startups, gaming, finance and most fields of enterprise.
+
+Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
-<https://abuxton.github.io>
-
-> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
+<!--
+I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
+-->
 
 ---
 
