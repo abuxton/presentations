@@ -1,7 +1,5 @@
-# Complimentary Terraform
+# Terraform with Compliments
 
-This deck presents a discussion on Terraform in a complimentary role to pre-provisioning, and post deployment configuration.
+A discussion on Terraform in a complementary role to pre-provisioning and post-deployment configuration, and on the difference between competing and complementing.
 
-A discussion on using Terraform with respect to complimentary tooling, and the difference between competing and complimenting.
-
-Presents the features of the language and client usage to work in compliment with tools such as Ansible and Cloud formation templates for one example.
+It covers the features of the language and the client that let Terraform work alongside other tools, such as Ansible and CloudFormation templates.

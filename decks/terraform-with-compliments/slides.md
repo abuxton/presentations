@@ -9,36 +9,36 @@ footer: "abuxton.github.io"
 
 <!-- _class: lead -->
 
-# Complimentary Terraform
+# Complementary Terraform
 
-Using Terraform with Other tools such as Packer, Configuration Management (Ansible, Puppet etc) and scripts used in day 2 operations. A discussion.
+Using Terraform with other tools such as Packer, configuration management (Ansible, Puppet etc.) and the scripts you use in day 2 operations. A discussion.
 
 ![bg right:45% fit](https://imgs.xkcd.com/comics/automation.png)
 
 <!--
-- Deck presentation of Terraform, boundaries and lifecycle management complimentary to other tools such as Packer & config management tools.
+- A deck on Terraform, boundaries and lifecycle management, complementary to other tools such as Packer and config management.
 -->
 
 ---
 
-# Introductions First!
+# Introductions first!
 
-From a background in scratching around in the guts of disparate and deprecated systems both technological and physical. A former lots of things, project manager, system administrator, university technician, Product Owner, consultant and chef! (The food type).
+I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
 <https://abuxton.github.io>
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 
 ![bg fit](_images/anders.com-devops_tooling.png)
 
 <!--
-- Yeah thats terrifying!
-- what goes where?
-- who does what?
+- Yeah, that's terrifying!
+- What goes where?
+- Who does what?
 - Who is responsible for X?
 - Who made that decision?
 -->
@@ -47,7 +47,7 @@ From a background in scratching around in the guts of disparate and deprecated s
 
 # Terraform
 
-Lets start with Terraform
+Let's start with Terraform
 
 - Infrastructure as Code (IaC)
 - Declarative modelling language (HCL)
@@ -55,57 +55,57 @@ Lets start with Terraform
 
 ![bg right:45% fit](../../assets/_shared/_images/512px-Terraform_Logo.svg.png)
 
-> Widely used, community driven, but it's rarely solely used.
+> It's widely used and community driven, but it's rarely used on its own.
 
 ---
 
 # Provisioning
 
-Packer and Provisioners
+Packer and provisioners
 
 - [Provisioners](https://developer.hashicorp.com/packer/docs/provisioners)
   - Scripting languages
-  - Ansible, Puppet, Salt etc [plugins](https://developer.hashicorp.com/packer/plugins)
+  - Ansible, Puppet, Salt etc. [plugins](https://developer.hashicorp.com/packer/plugins)
 
 ![bg right:45% fit](_images/packer-intro-illustration.svg)
 
-> Lets start with a classic example, terraform can't build images easily so we extend it's capabilities with Packer.
+> Let's start with a classic example. Terraform can't build images easily, so we extend its capabilities with Packer.
 
 <!--
 - Boundaries
     - Packaging images
-    - configuring those images using provisioners
-    - may be the same configuration management tool we'll discuss later
+    - Configuring those images using provisioners
+    - Might be the same configuration management tool we'll discuss later
 -->
 
 ---
 
-# Platform specific automation
+# Platform-specific automation
 
-- Amazon Cloud Formation
-- Azure ARM templates
+- AWS CloudFormation
+- Azure Resource Manager (ARM) templates
 - GCP Deployment Manager
-- VMWare Aria
-- Others you can mention!
+- VMware Aria
+- Any others you can mention!
 
 ![bg right:45% fit](https://imgs.xkcd.com/comics/the_cloud.png)
 
-> At the other end we have platform specific automation
+> At the other end, we have platform-specific automation.
 
 ---
 
 # Day 2 operations
 
-- Ansible, Chef, Puppet, Salt ...
+- Ansible, Chef, Puppet, Salt...
 - Autoscaling configuration
-- UI driven change process
-- People driven change
+- UI-driven change process
+- People-driven change
 
 ![bg right:45% fit](_images/trondrift.jpeg)
 
-Who can resist an excuse to use a Tron bike to illustrate DRIFT!
+Who can resist an excuse to use a Tron bike to illustrate DRIFT?!
 
-> In the middle we have those things that cause change whether prescriptive or adhoc.
+> In the middle, we have the things that cause change, whether prescriptive or ad hoc.
 
 ---
 
@@ -142,10 +142,10 @@ tags = {
 
 # Terraform concepts
 
-- Lifecycle managment
+- Lifecycle management
 - State management
   - `state rm`
-  - `terraform --target`
+  - `terraform apply -target`
 - Sentinel `on_change` policies
 
 ```hcl
@@ -162,11 +162,11 @@ resource "aws_instance" "example" {
 }
 ```
 
-> Which ever tool as responsibility, you need to know how to remove that responsibility from the others NOT just Terraform
+> Whichever tool has responsibility, you need to know how to take that responsibility off the others, NOT just Terraform.
 
 <!--
 - Puppet, Ansible, Chef (dry-run enforcement)
-- platform specific tools
+- Platform-specific tools
 -->
 
 ---
@@ -177,7 +177,7 @@ resource "aws_instance" "example" {
 
 Feel free to ask, I may even have an answer!
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 
@@ -196,4 +196,4 @@ Feel free to ask, I may even have an answer!
 - <https://developer.hashicorp.com/packer>
 - <https://docs.hashicorp.com/sentinel>
 
-> If you want me to remove your intellectual property feel free to contact me!
+> If you want me to remove your intellectual property, feel free to contact me!

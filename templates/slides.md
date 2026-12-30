@@ -20,9 +20,9 @@ Speaker notes go in comments like this one.
 
 ---
 
-# Introductions First!
+# Introductions first!
 
-From a background in scratching around in the guts of disparate and deprecated systems both technological and physical. A former lots of things, project manager, system administrator, university technician, Product Owner, consultant and chef! (The food type).
+I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 

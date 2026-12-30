@@ -11,41 +11,41 @@ footer: "abuxton.github.io"
 
 # Three Days of Change
 
-Actually more a discussion of DevOps tools integration, collaboration and day 0, day 1 and day 2 operations.
+Actually, it's more a discussion of DevOps tool integration, collaboration, and day 0, day 1 and day 2 operations.
 
 ![bg right:45% fit](https://imgs.xkcd.com/comics/differentiation_and_integration.png)
 
 <!--
-- Deck presentation to discuss tooling, DevOps and boundaries of responsibilities.
+- A deck to discuss tooling, DevOps and the boundaries of responsibility.
 -->
 
 ---
 
-# Introductions First!
+# Introductions first!
 
-From a background in scratching around in the guts of disparate and deprecated systems both technological and physical. A former lots of things, project manager, system administrator, university technician, Product Owner, consultant and chef! (The food type).
+I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
 <https://abuxton.github.io>
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 
 # What Comes First?
 
-## Day -1, 0, Chicken or Egg?
+## Day -1, 0, chicken or egg?
 
 - Roles and responsibilities
 - Communication
 - Capabilities
-- Which tools if any?
+- Which tools, if any?
 
-> DevOps. Community communicating **augmentation**, **capabilities** and **responsibilities** via use of tooling and advertised agreed responsibilities.
+> DevOps: a community communicating **augmentation**, **capabilities** and **responsibilities** through its tooling, and through responsibilities that are agreed and advertised.
 
 <!--
-- Discuss start up thoughts, DevOps adoption, Change projects they all face this same challenge.
+- Discuss startup thoughts, DevOps adoption and change projects. They all face this same challenge.
 -->
 
 ---
@@ -57,59 +57,59 @@ From a background in scratching around in the guts of disparate and deprecated s
 ![bg right:45% fit](https://imgs.xkcd.com/comics/dependency.png)
 
 <!--
-- setting the boundaries, decide how you'll evaluate, how you decide and do not be scared to revisit
+- Set the boundaries, decide how you'll evaluate and how you'll decide, and don't be scared to revisit it.
 -->
 
 ---
 
-# Deployment, Provisioning and Infrastructure
+# Deployment, provisioning and infrastructure
 
-- Version Control Service (vcs)
-- IaC, Infrastructure as Code (IaC)
+- Version control system (VCS)
+- Infrastructure as Code (IaC)
 - Pipelines
-- build, deploy and configuration
-- testing, acceptance and monitoring
+- Build, deployment and configuration
+- Testing, acceptance and monitoring
 
 ![bg right:45% vertical fit](_images/qentelli.com-devops-roadmap.png)
 ![bg right:45% fit](../../assets/_shared/_images/usualsuspects.png)
 
 <!--
-- Stand on teh shoulder of giants, other people have tested, tried and you should not be afraid to cut those corners to start.
+- Stand on the shoulders of giants. Other people have tried and tested this, so don't be afraid to cut those corners to get started.
 -->
 
 ---
 
-# Manage, configure and Operate
+# Manage, configure and operate
 
 ## Setting boundaries and respecting them
 
-Ironically I did not ask!
+Ironically, I didn't ask!
 
 ![bg right:45% fit](_images/dzone-devops.png)
 
 <!--
-- Need to understand limitations, respect boundaries and how to work with tools, teams and responsibilities that cross boundaries
+- You need to understand limitations, respect boundaries, and know how to work with tools, teams and responsibilities that cross them.
 -->
 
 ---
 
-# Manage, configure and Operate
+# Manage, configure and operate
 
 ## Setting boundaries and respecting them
 
-Ironically I did not ask!
+Ironically, I didn't ask!
 
 ![bg right:45% fit](_images/harness-devops-tools.png)
 
 <!--
-- There is no perfect right answer, so you have to be able to review, and reconfirm or ascertain a new requirement and change.
+- There's no perfect right answer, so you have to be able to review it, then either reconfirm it or spot a new requirement and change.
 -->
 
 ---
 
-# Manage, configure and Operate
+# Manage, configure and operate
 
-## How do you work within the boundaries you set
+## How do you work within the boundaries you set?
 
 - Tool limits, soft and hard
 - Team responsibility
@@ -125,7 +125,7 @@ Ironically I did not ask!
 
 Feel free to ask, I may even have an answer!
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 
@@ -139,11 +139,11 @@ Feel free to ask, I may even have an answer!
 
 # References
 
-- <https://xkcd.com> always for providing humour and visiual entertainment.
+- <https://xkcd.com> always for providing humour and visual entertainment.
 - <https://harness.io/blog/devops-tools-lifecycle-mesh>
 - <https://medium.com/@BangBitTech/a-comprehensive-guide-to-devops-its-tools-ecosystem-83d739cdf543>
 - <https://www.qentelli.com/thought-leadership/insights/developing-devops-transformation-roadmap>
 - <https://hashicorp.com>
 - <https://nextgendevops.com/author/nextgendevops/>
 
-> If you want me to remove your intellectual property feel free to contact me!
+> If you want me to remove your intellectual property, feel free to contact me!

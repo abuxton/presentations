@@ -12,19 +12,19 @@ draft: true
 
 # Terraform with Configuration Management
 
-Terraform used alongside configuration management tools such as, but not exclusive to, Ansible, Chef, Puppet and Salt.
+Using Terraform alongside configuration management tools such as (but not only) Ansible, Chef, Puppet and Salt.
 
 ---
 
-# Introductions First!
+# Introductions first!
 
-From a background in scratching around in the guts of disparate and deprecated systems both technological and physical. A former lots of things, project manager, system administrator, university technician, Product Owner, consultant and chef! (The food type).
+I've a background in scratching around in the guts of disparate and deprecated systems, both technological and physical. I'm a former lots of things: project manager, system administrator, university technician, product owner, consultant and chef! (The food type.)
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
 <https://abuxton.github.io>
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 
@@ -34,7 +34,7 @@ From a background in scratching around in the guts of disparate and deprecated s
 
 Feel free to ask, I may even have an answer!
 
-> Feel free to buy me a coffee and ask my opinion on anything technology, DevOps, or system architecture and  configuration management.
+> Feel free to buy me a coffee and ask my opinion on anything to do with technology, DevOps, system architecture or configuration management.
 
 ---
 

@@ -1,5 +1,9 @@
-# terraform with configuration management
+# Terraform with Configuration Management
 
-A discussion on teh specific topic of Terraform used in correlation with configuration management tools such as but not exclusive to Ansible, Chef, Puppet and Salt.
+A discussion on using Terraform with configuration management tools such as (but not only) Ansible, Chef, Puppet and Salt.
 
-An excuse to work out some slides and an example repository to use Ansible with Hashicorp Packer for Image provisioning, and Ansible in the provisioning stage of terraform as well as the day 2 management and update of a server originally provisioned and managed by Terraform
+It's an excuse to work out some slides and an example repository that uses Ansible:
+
+- with HashiCorp Packer, for image provisioning
+- in the provisioning stage of Terraform
+- for day 2 management and updates of a server originally provisioned and managed by Terraform

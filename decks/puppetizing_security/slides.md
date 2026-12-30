@@ -17,9 +17,9 @@ footer: "@digitaladept · abuxton.github.io"
 
 # Introductions
 
-A need to support my coffee addiction has taken me around the world working with and supporting all manner of development teams. The same addiction has supported me through long days and nights of platform integrations, fire fighting and launch management for various development teams in startups, gaming, finance and most fields of enterprise.
+A need to support my coffee addiction has taken me around the world, working with and supporting all manner of development teams. The same addiction has got me through long days and nights of platform integrations, firefighting and launch management in startups, gaming, finance and most fields of enterprise.
 
-Feel free to buy me a coffee and ask my opinion on anything tech based, DevOps, or Comic book and Climbing.
+Feel free to buy me a coffee and ask my opinion on anything to do with tech, DevOps, comic books or climbing.
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
@@ -27,14 +27,14 @@ Feel free to buy me a coffee and ask my opinion on anything tech based, DevOps, 
 
 <!-- _class: dense -->
 
-# Standards, Benchmarks and more...
+# Standards, benchmarks and more...
 
-### Commonality of approach is important to recognise.
+### It's important to recognise what the approaches have in common.
 
-- What or who are asserting the standard you comply to
-- What provides the *Capability* to test for *Compliance*, *Remediate* or implement *Assurance*
-- How to manage exceptions, expectation and take *Responsibility*.
-- How to report or *Communicate* these elements.
+- What, or who, is asserting the standard you comply with.
+- What provides the *capability* to test for *compliance*, *remediate* or implement *assurance*.
+- How to manage exceptions and expectations, and take *responsibility*.
+- How to report or *communicate* these elements.
 
 ![bg right:45% fit](_images/sec_complience_blackboard.jpg)
 
@@ -42,29 +42,29 @@ Feel free to buy me a coffee and ask my opinion on anything tech based, DevOps, 
 
 # State of the Union
 
-How do you work out were you pass and were you currently fail?
+How do you work out where you pass and where you currently fail?
 
-- Inventory tools such as Facter, Ohai.
-- Adhoc scripts and reports with utilities such as Bolt or Ansible.
-- Scanning applications such as Nessus
-- Partial coverage from infrastructure tools such as Satelite
+- Inventory tools such as Facter and Ohai.
+- Ad hoc scripts and reports with utilities such as Bolt or Ansible.
+- Scanning applications such as Nessus.
+- Partial coverage from infrastructure tools such as Satellite.
 
 ---
 
-# Remediation and Assurance
+# Remediation and assurance
 
-- Adhoc Remediation with adhoc user driven actions, Scripts, or orchestration tools such as Puppet Bolt Task and Plans.
-- Long term initial remediation with image management, template development or containerization.
-- Assurance with automation or configuration management such as Salt, SCCM, or Puppet.
-- How do we communicate exceptions.
+- Ad hoc remediation with user-driven actions, scripts, or orchestration tools such as Puppet Bolt tasks and plans.
+- Long-term initial remediation with image management, template development or containerisation.
+- Assurance with automation or configuration management such as Salt, SCCM or Puppet.
+- How do we communicate exceptions?
 
 ---
 
 # Communication and reporting
 
-- Report the State of the Union
-- Report remediation
-- Report assurance
+- Report the State of the Union.
+- Report remediation.
+- Report assurance.
 - Business analysis on both.
 
 ![bg right:45% fit](_images/xkcd_2166_stack.png)
@@ -73,10 +73,10 @@ How do you work out were you pass and were you currently fail?
 
 # How does this tie into Puppet?
 
-- Facter, Inventory service PQL, or Bolt tasks for inventory and discovery.
+- Facter, the inventory service, PQL or Bolt tasks for inventory and discovery.
 - Bolt or Puppet for remediation.
-- Puppet for assurance
-- Console, Remdiate and Impact Analysis for reporting, or Bolt Apply Plans and Bolt reports.
+- Puppet for assurance.
+- Console, Remediate and Impact Analysis for reporting, or Bolt apply plans and Bolt reports.
 
 ---
 

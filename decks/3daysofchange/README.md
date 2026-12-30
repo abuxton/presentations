@@ -1,5 +1,5 @@
 # Three Days of Change
 
-A open discussion of the Three (3) days of adoption, deployment, and operations in regards DevOps.
+An open discussion of the three days of DevOps: adoption, deployment and operations.
 
-DevOps tooling, DevOps community and considerations in regards capability, responsibility and communications.
+It covers DevOps tooling, the DevOps community, and what to think about when it comes to capability, responsibility and communication.

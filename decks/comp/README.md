@@ -1,9 +1,7 @@
-# Complimentary not Competative
+# Complementary, not Competitive
 
-Discussion on using DevOps tools in a complimentary manner.
+A discussion on using DevOps tools in a complementary way.
 
-Discussing the usage of different tools that have competing usage in certain areas of a DevOps platform in a complimentary way with ideas on best practices and considerations.
+Some tools compete in certain areas of a DevOps platform. This is about using them together anyway, with ideas on best practice and what to consider.
 
-A discussion on not letting your self get embroiled in OS wars, language disputes and vendor promoted competative values.
-
-Rather working as a DevOps community to compliment your workflow, needs and requirements with which ever tools you choose.
+It's about not getting yourself embroiled in OS wars, language disputes and vendor-promoted competitive values. Work as a DevOps community instead, and complement your workflow, needs and requirements with whichever tools you choose.

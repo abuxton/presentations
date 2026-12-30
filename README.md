@@ -6,9 +6,9 @@ Each folder in [`decks`](decks) is one presentation: a `slides.md` you can read 
 | --- | --- |
 | Automating, Configuring and Managing Security | [markdown](decks/puppetizing_security/slides.md) |
 | Chicken or the Eggs | [markdown](decks/cote/slides.md) |
-| Complimentary not Competitive | [markdown](decks/comp/slides.md) |
+| Complementary, not Competitive | [markdown](decks/comp/slides.md) |
 | DevOps Distilled | [markdown](decks/devops_distilled/slides.md) |
-| Roles First Implementation | [markdown](decks/roleplay/slides.md) |
+| Roles-First Implementation | [markdown](decks/roleplay/slides.md) |
 | Terraform with Compliments | [markdown](decks/terraform-with-compliments/slides.md) |
 | Terraform with Configuration Management (draft) | [markdown](decks/terraform-cfgmgmt/slides.md) |
 | Three Days of Change | [markdown](decks/3daysofchange/slides.md) |

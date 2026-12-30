@@ -2,14 +2,14 @@
 marp: true
 theme: abuxton
 paginate: true
-title: "Roles First Implementation"
-description: "Role and profile led Puppet development, a little like Minecraft."
+title: "Roles-First Implementation"
+description: "Role and profile-led Puppet development, a little like Minecraft."
 footer: "@digitaladept · abuxton.github.io"
 ---
 
 <!-- _class: lead -->
 
-# Roles First Implementation!
+# Roles-first implementation!
 
 ![bg right:45% fit](_images/learning-puppet-basic-thing-64-638.jpg)
 
@@ -17,25 +17,25 @@ footer: "@digitaladept · abuxton.github.io"
 
 # Who am I?
 
-- One of Puppet Labs London based Professional Service Engineers, coming from a background in the London start up community with a heavy leaning towards the devops culture.
-- The need to support my coffee addiction has taken me around the world working with and supporting all manner of development teams. The same addiction supported me through long nights of fire fighting and launch management for various game titles within EA, before I joined Puppet Labs.
+- One of Puppet Labs' London-based Professional Services Engineers, from a background in the London startup community with a heavy leaning towards DevOps culture.
+- The need to support my coffee addiction has taken me around the world, working with and supporting all manner of development teams. The same addiction got me through long nights of firefighting and launch management for various game titles at EA, before I joined Puppet Labs.
 
 ### Feel free to buy me a coffee.
 
 #### @digitaladept
 
-#### abuxton on github
+#### abuxton on GitHub
 
 ---
 
-# Role and Profiles lead development!
+# Role and profile-led development!
 
-## The architects approach, maybe!
+## The architect's approach, maybe!
 
-- Identifying the Roles first.
-- Using Roles & Profiles as placeholders?
-- Its a little like minecraft!
-- Does this work for everyone.
+- Identifying the roles first.
+- Using roles and profiles as placeholders?
+- It's a little like Minecraft!
+- Does this work for everyone?
 
 ---
 
@@ -45,67 +45,67 @@ footer: "@digitaladept · abuxton.github.io"
 
 ---
 
-# Know your Roles!
+# Know your roles!
 
-## Your not shooting for the unknown
+## You're not shooting for the unknown
 
-- Seriously who ever started with Puppet in a truley green field?
-- Load balancers, applications, environments, datacenters, clients and more!
+- Seriously, who ever started with Puppet in a truly green field?
+- Load balancers, applications, environments, data centres, clients and more!
 
 ---
 
-# They are not set in stone!
+# They're not set in stone!
 
 ## Don't be scared to get it wrong.
 
-You won't recognise all the roles first time, but you can start by calling out the ones you do know.
+You won't recognise all the roles the first time, but you can start by calling out the ones you do know.
 
-- This does not mean you'll have to Puppetize them!
+- This doesn't mean you'll have to Puppetise them!
 - They change.
 - They don't all survive!
-- The ones you missed may surface at anytime!
+- The ones you missed may surface at any time!
 
 ---
 
 <!-- _class: lead -->
 
-# How do Profiles fit in?
+# How do profiles fit in?
 
 ---
 
-# Place Holders
+# Placeholders
 
 ## Yeah, literally bookmarks.
 
-Profiles as place holders are more dificult concept, but not all of them.
+Profiles as placeholders are a more difficult concept, but not all of them.
 
-- Setting expectation.
-- Psuedo Puppet code!
+- Setting expectations.
+- Pseudo Puppet code!
 - Prototyping.
 
 ---
 
 <!-- _class: dense -->
 
-# Its a little like Minecraft!
+# It's a little like Minecraft!
 
 ## Stay with me, honest...
 
-You've either played or you have not. But every thing in Minecraft is layers of buildings blocks in collections. Your mountain is made up of dozens of layered blocks, recognisable as a mountain and not always the same core materials as the next one.
+You've either played it or you haven't. But everything in Minecraft is layers of building blocks in collections. Your mountain is made up of dozens of layered blocks, recognisable as a mountain, but not always the same core materials as the next one.
 
-Your Crafting Table is the same components as mine. Sorry I said Crafting Table, I meant Jenkins server!
+Your crafting table is made of the same components as mine. Sorry, I said crafting table. I meant Jenkins server!
 
 ![bg right:45% fit](_images/crafting-table.png)
 
 ---
 
-# Psuedo Puppet Code
+# Pseudo Puppet code
 
-## I could be suggesting you use Rspec!
+## I could be suggesting you use RSpec!
 
 ```puppet
 class roles::build_server {
-  #classses = hiera('roels::build_server::classes')
+  #classes = hiera('roles::build_server::classes')
   classes = [
     'profiles::base',
     'profiles::build_server',
@@ -120,23 +120,23 @@ class roles::build_server {
 
 ---
 
-# Proto Puppet Code
+# Proto Puppet code
 
-## Its alive!
+## It's alive!
 
 ```shell
 [peadmin@master ~]# mco puppet runonce -C roles::build_server
 ```
 
-Using classification we can prototype the classification methodology, the ENC, and the infastructure.
+Using classification we can prototype the classification methodology, the ENC and the infrastructure.
 
-We can review in the Puppet Console the run, the notifications and start to build up graphs of the model for our implimentation.
+We can review the run and the notifications in the Puppet console, and start to build up graphs of the model for our implementation.
 
 ---
 
 # Don't be scared to start again
 
-## XKCD, its that or kittens!
+## XKCD, it's that or kittens!
 
 ![bg right:45% fit](_images/xkcd_git_1597.png)
 
@@ -150,30 +150,30 @@ We can review in the Puppet Console the run, the notifications and start to buil
 
 # Does this approach work?
 
-## Somewhat it depends on you!
+## Somewhat. It depends on you!
 
-It honestly depends on your approach, responsibility and ability to see the end objective.
-
----
-
-# This is not for everyone.
-
-## Really its not!
-
-- Some people can not see the wood for the trees.
-- Try it for your self and find out.
-
-But do not be afraid to realise you were wrong, you need to refactor the roles, and extend the profiles.
+It honestly depends on your approach, your responsibility and your ability to see the end objective.
 
 ---
 
-# Application Orchestration
+# This isn't for everyone.
+
+## Really, it's not!
+
+- Some people can't see the wood for the trees.
+- Try it for yourself and find out.
+
+But don't be afraid to realise you were wrong, and that you need to refactor the roles and extend the profiles.
+
+---
+
+# Application orchestration
 
 ## Here's a thought for you.
 
-[Application Management](https://puppetlabs.com/introducing-puppet-application-orchestration) is coming soon, this approach is even more valid if your looking to the future and that as part fo your strategy.
+[Application Management](https://puppetlabs.com/introducing-puppet-application-orchestration) is coming soon. This approach is even more valid if you're looking to the future, and that's part of your strategy.
 
-- The application tiers strongly leverage Roles and Profiles.
+- The application tiers lean heavily on roles and profiles.
 - Knowing the relationship between the parts of your application will be massively important.
 
 ---
@@ -186,10 +186,10 @@ But do not be afraid to realise you were wrong, you need to refactor the roles, 
 
 # Credits
 
-## Yeah I'm not that talented!
+## Yeah, I'm not that talented!
 
-- [Craig dunn](https://puppetlabs.com/presentations/designing-puppet-rolesprofiles-pattern)
+- [Craig Dunn](https://puppetlabs.com/presentations/designing-puppet-rolesprofiles-pattern)
 - [Gary Larizza](https://puppetlabs.com/blog/git-workflows-puppet-and-r10k)
 - [Minecraft](http://www.pixelpapercraft.com/print/minecraft-block)
 - [XKCD](https://xkcd.com/1597)
-- [Title image - Ger Apeldoorn](http://puppetspecialist.nl/MPIpres/#1)
+- [Title image: Ger Apeldoorn](http://puppetspecialist.nl/MPIpres/#1)
