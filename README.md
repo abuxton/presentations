@@ -41,7 +41,8 @@ Things worth knowing:
 - Write lists with `-`. Marp reveals lists written with `*` one item at a time.
 - `![bg right:45% fit](_images/picture.png)` puts a picture beside the text.
 - `<!-- _class: lead -->` is for title slides, `dense` for slides with a lot of text, and `columns` for text beside code.
-- The look is in [`themes/abuxton.css`](themes/abuxton.css). The Marp extension for VS Code previews slides with it.
+- The look is in [`themes/abuxton.css`](themes/abuxton.css), and matches the [blog](https://blog.abcdevelopment.co.uk). The Marp extension for VS Code previews slides with it.
+- Slides follow your device, so a laptop in dark mode presents dark slides. To always present light ones, change `color-scheme` in the theme to `light`.
 
 ## Publishing
 
@@ -53,4 +54,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents start at [AGENTS.md](AGENT
 
 ## Licence
 
-The words, theme and scripts are released into the public domain under the [Unlicense](LICENSE). That doesn't cover other people's work shown in the decks, such as xkcd comics, photographs, logos and vendor diagrams. Those belong to their owners, on their own terms.
+The words, theme and scripts are released into the public domain under the [Unlicense](LICENSE). That doesn't cover other people's work shown in the decks, such as xkcd comics, photographs, logos and vendor diagrams. Those belong to their owners, on their own terms. The fonts in [`assets/fonts`](assets/fonts), Lato and Source Sans 3, are under the SIL Open Font License, which is kept beside them.
