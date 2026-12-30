@@ -11,7 +11,7 @@ footer: "@digitaladept · abuxton.github.io"
 
 # DevOps Distilled
 
-### The Essance of DevOps! and no I don't mean sweat and toil.
+### The essence of DevOps! And no, I don't mean sweat and toil.
 
 ![bg right:45% fit](_images/devops-ipa.jpg)
 
@@ -19,9 +19,9 @@ footer: "@digitaladept · abuxton.github.io"
 
 # Introductions
 
-A need to support my coffee addiction has taken me around the world working with and supporting all manner of development teams. The same addiction has supported me through long days and nights of platform integrations, fire fighting and launch management for various development teams in startups, gaming, finance and most fields of enterprise.
+A need to support my coffee addiction has taken me around the world, working with and supporting all manner of development teams. The same addiction has got me through long days and nights of platform integrations, firefighting and launch management in startups, gaming, finance and most fields of enterprise.
 
-Feel free to buy me a coffee and ask my opinion on anything tech based, DevOps, or Comic book and Climbing.
+Feel free to buy me a coffee and ask my opinion on anything to do with tech, DevOps, comic books or climbing.
 
 ![bg right:45% fit](../../assets/_shared/_images/me_fire_cmoss_e42014.jpg)
 
@@ -29,22 +29,22 @@ Feel free to buy me a coffee and ask my opinion on anything tech based, DevOps, 
 
 # What is DevOps to you?
 
-It's a simple question but such a complex answer!
+It's a simple question, but such a complex answer!
 
-- Recuiters think it's...
+- Recruiters think it's...
 - Enterprise thinks it's...
-- Startups think it's..
+- Startups think it's...
 - The dictionary says it's...
 
 ---
 
 # How do you DevOps?
 
-- Impliment a siloed team?
-- Try and change your companies
-- Bring in transformation via consultants
-- Utilize `All the THINGS!`
-- another way.
+- Implement a siloed team?
+- Try to change your company?
+- Bring in transformation via consultants?
+- Use `All the THINGS!`?
+- Another way?
 
 ---
 
@@ -60,19 +60,19 @@ Let me bring it back to real basics:
 
 # Favourite DevOps tool
 
-### What if I told you Email, news groups and Chat clients?
+### What if I told you email, newsgroups and chat clients?
 
-- They are the core of communication
-- They provide history of where you stated capabilities of your team, tools or products.
-- They provide similar history of responsibility for capabilities, and enablement or denial and refusal.
+- They're the core of communication.
+- They give you a history of where you stated the capabilities of your team, tools or products.
+- They give you a similar history of who's responsible for those capabilities, and of enablement, denial and refusal.
 
 ![bg right:45% fit](_images/CloudNativeLandscape_v0.9.4_cncf.jpg)
 
 ---
 
-# Did I speak in the negative
+# Did I speak in the negative?
 
-### Denial and refusal are not negative things!
+### Denial and refusal aren't negative things!
 
 ![bg right:45% fit](_images/positive_attitude.png)
 
@@ -81,10 +81,10 @@ Let me bring it back to real basics:
 # How does distilling it help?
 
 - Simplify how and where to start adoption.
-- Simplify how you look at the ridiculous breath of tools.
-- Simplify how you review where your organization stands today.
+- Simplify how you look at the ridiculous breadth of tools.
+- Simplify how you review where your organisation stands today.
 
-Stop caring if you and your organisation are Agile, ITIL, old or new, enterprise of startup.
+Stop caring if you and your organisation are Agile, ITIL, old, new, enterprise or startup.
 
 ---
 

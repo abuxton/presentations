@@ -1,3 +1,3 @@
-# Roleplay - a presentation about role lead roles and profiles.
+# Roleplay: role-led roles and profiles
 
-Roles and Profiles paradigm is a key part of Puppet development and code re-suse. As such what if we lead the development with Roles adn profiles, building up the modules as the need presents its self.
+The roles and profiles paradigm is a key part of Puppet development and code reuse. So what if we led the development with roles and profiles, and built up the modules as the need presents itself?
