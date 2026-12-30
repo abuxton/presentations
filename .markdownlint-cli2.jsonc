@@ -1,6 +1,6 @@
 {
   "globs": ["**/*.md"],
-  "ignores": ["node_modules"],
+  "ignores": ["node_modules", "tmp"],
   "config": {
     "MD013": false, // line length
     "MD001": false, // heading levels are chosen for their size on the slide
