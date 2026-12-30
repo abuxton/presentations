@@ -135,7 +135,7 @@ Feel free to ask, I may even have an answer!
 
 <!-- _class: lead -->
 
-![w:640](../../assets/_shared/_images/thankyou_cloud.jpeg)
+![w:800](../../assets/_shared/_images/thankyou_cloud.jpeg)
 
 [Photo: wwworks on Flickr](https://www.flickr.com/photos/wwworks/4759535950)
 

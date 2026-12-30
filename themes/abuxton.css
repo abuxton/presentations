@@ -2,53 +2,124 @@
 /* @auto-scaling true */
 @import "default";
 
+/* Looks like a page of blog.abcdevelopment.co.uk: its fonts, its colours, and light or dark
+   to suit the device. In light-dark(), light comes first. To always present light slides,
+   change color-scheme on section to "light". */
 :root {
-  --ink: #1d1d1b;
-  --muted: #6b6b66;
-  --paper: #ffffff;
-  --rule: #e4e0d6;
-  --accent: #b3261e;
-  --code-bg: #f4f1ea;
+  --paper: light-dark(#ffffff, #1b1b1e);
+  --side: light-dark(#f6f8fa, #232327);
+  --rule: light-dark(#e3e6ea, #38383c);
+  --ink: light-dark(#34343c, #c3c4c6);
+  --heading: light-dark(#2a2a2a, #e6e6e6);
+  --muted: light-dark(#6a6a6a, #a6a6a6);
+  --link: light-dark(#0056b2, #8ab4f8);
+  --code-bg: light-dark(#f6f8fa, #26262a);
+  --shadow: 0 6px 22px light-dark(rgb(80 80 90 / 16%), rgb(0 0 0 / 50%));
 }
+
+/* The blog's fonts, kept here so a talk looks right with no internet.
+   The paths start from decks/<name>/, where the built page sits. */
+@font-face { font-family: Lato; font-weight: 400; src: url("../../assets/fonts/lato-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 400; src: url("../../assets/fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 400; font-style: italic; src: url("../../assets/fonts/source-sans-3-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; src: url("../../assets/fonts/source-sans-3-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 700; src: url("../../assets/fonts/source-sans-3-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 900; src: url("../../assets/fonts/source-sans-3-latin-900-normal.woff2") format("woff2"); }
 
 section {
-  background: var(--paper);
+  /* A bar along the bottom for the footer and page number */
+  background:
+    linear-gradient(var(--rule), var(--rule)) 0 calc(100% - 57px) / 100% 1px no-repeat,
+    linear-gradient(var(--side), var(--side)) 0 100% / 100% 58px no-repeat,
+    var(--paper);
   color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 28px;
-  line-height: 1.45;
-  padding: 60px 70px 80px;
+  color-scheme: light dark;
+  font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  font-size: 29px;
+  isolation: isolate;
+  line-height: 1.42;
+  padding: 60px 70px 84px;
+  position: relative;
 }
 
-h1, h2, h3, h4 { color: var(--ink); border: 0; line-height: 1.2; font-weight: 700; }
-h1 { font-size: 1.8em; margin: 0 0 0.35em; padding: 0; }
-h2 { font-size: 1.2em; margin: 0 0 0.8em; color: var(--accent); font-weight: 600; }
-h3 { font-size: 1.05em; margin: 0 0 0.6em; color: var(--muted); font-weight: 600; }
+/* The picture beside or behind the words sits on a white card. Marp draws it on a layer of
+   its own and resets these boxes, hence !important. */
+section figure {
+  background-color: #fff !important;
+  background-origin: content-box !important;
+  border-radius: 10px !important;
+  box-shadow: var(--shadow) !important;
+  box-sizing: border-box !important;
+  height: auto !important;
+  margin: 40px 40px 98px 0 !important;
+  padding: 22px !important;
+}
+section[data-marpit-advanced-background="background"]:not([data-marpit-advanced-background-split]) figure { margin-left: 40px !important; }
+
+h1, h2, h3, h4 { border: 0; font-weight: 400; line-height: 1.16; padding: 0; }
+h1, h4 { color: var(--heading); font-family: Lato, system-ui, sans-serif; }
+h1 { font-size: 1.75em; margin: 0 0 0.35em; text-wrap: balance; }
+h2, h3 { color: var(--muted); font-size: 1.1em; font-style: italic; margin: 0 0 0.9em; }
 h4 { font-size: 1em; }
-a { color: var(--accent); overflow-wrap: anywhere; }
-li + li { margin-top: 0.3em; }
+a { color: var(--link); overflow-wrap: anywhere; }
+li + li { margin-top: 0.28em; }
 
 blockquote {
-  border-left: 4px solid var(--accent);
-  color: var(--muted);
-  font-size: 0.8em;
-  margin: 1.4em 0 0;
-  padding: 0 0 0 1em;
+  background: var(--side);
+  border: 0;
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 0.82em;
+  margin: 1.2em 0 0;
+  padding: 0.8em 1.1em;
 }
 
 code { background: var(--code-bg); }
-pre { background: var(--code-bg); border: 0; border-left: 4px solid var(--accent); border-radius: 0; font-size: 0.72em; }
-video { display: block; max-width: 100%; max-height: 430px; margin: 0 auto; }
+pre { background: var(--code-bg); border: 1px solid var(--rule); border-radius: 10px; font-size: 0.68em; line-height: 1.45; }
+video { display: block; margin: 0 auto; max-height: 430px; max-width: 100%; }
 
-footer, section::after { color: var(--muted); font-size: 16px; }
+footer, section::after { bottom: 0; color: var(--muted); font-size: 17px; font-weight: 600; height: 58px; line-height: 58px; padding: 0; }
+footer { left: 70px; top: auto; }
+section::after { right: 40px; }
 
-/* Title, section and closing slides: <!-- _class: lead --> */
-section.lead h1 { font-size: 2.4em; }
+/* Title, section and closing slides: <!-- _class: lead -->
+   The blog's photo and name go above the title. */
+section.lead { background: var(--side); }
+section.lead h1 { font-size: 2.35em; }
+section.lead blockquote { background: var(--paper); }
+section.lead h1::before {
+  color: var(--muted);
+  content: "Opinions of a Shadow Engineer!";
+  font: 900 25px/56px "Source Sans 3", system-ui, sans-serif;
+  height: 56px;
+  left: 142px;
+  position: absolute;
+  top: 52px;
+}
+section.lead h1::after {
+  background: url("../../assets/_shared/_images/avatar.jpg") center / cover;
+  border-radius: 50%;
+  content: "";
+  height: 56px;
+  left: 70px;
+  position: absolute;
+  top: 52px;
+  width: 56px;
+}
+
+/* A lead slide that is only a picture, such as the thank you. Its white background is
+   blended away, and on a dark slide the black words turn white. */
+section.lead:has(p > img:only-child) { text-align: center; }
+section.lead p:has(> img:only-child) { margin: 0 0 6px; }
+section.lead p > img:only-child { display: block; margin: 0 auto; mix-blend-mode: multiply; }
+@media (prefers-color-scheme: dark) {
+  section.lead p > img:only-child { filter: invert(1); mix-blend-mode: screen; }
+}
 
 /* Slides with a lot of text: <!-- _class: dense --> */
-section.dense { font-size: 23px; }
+section.dense { font-size: 25px; }
 
 /* Text beside code: <!-- _class: columns -->, then code goes on the right */
-section.columns { display: grid; grid-template-columns: 1fr 1.7fr; column-gap: 40px; align-content: center; }
+section.columns { align-content: center; column-gap: 40px; display: grid; grid-template-columns: 1fr 1.7fr; }
 section.columns > :not(footer) { grid-column: 1; }
-section.columns > marp-pre, section.columns > pre { grid-column: 2; grid-row: 1 / span 4; align-self: center; margin: 0; }
+section.columns > marp-pre, section.columns > pre { align-self: center; grid-column: 2; grid-row: 1 / span 4; margin: 0; }
